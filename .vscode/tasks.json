@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build and run DDA app",
+			"type": "shell",
+			"command": "/c/msys64/ucrt64/bin/g++.exe main.cpp mouse.cpp dda_line.cpp src/glad.c -Iinclude -I/c/msys64/ucrt64/include -L/c/msys64/ucrt64/lib -o dda_app.exe -lglfw3 -lopengl32 -lgdi32 -luser32 -lkernel32 && ./dda_app.exe",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
